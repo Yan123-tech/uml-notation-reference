@@ -204,7 +204,7 @@ onMounted(async () => {
       </nav>
     </article>
 
-    <aside class="hidden w-[190px] shrink-0 py-9 xl:block">
+    <aside class="hidden w-[190px] shrink-0 py-9 min-[1150px]:block">
       <div class="toc-panel sticky top-24">
         <PageToc :items="toc" />
       </div>
