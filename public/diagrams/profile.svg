@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="670" viewBox="0 0 1040 670" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" role="img">
+<defs>
+  <marker id="open" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14" fill="none" stroke="#111827" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+  <marker id="filled" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14 Z" fill="#111827" stroke="#111827" stroke-width="1"/>
+  </marker>
+  <marker id="inherit" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+  </marker>
+  <marker id="comp" viewBox="0 0 18 12" markerWidth="18" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,6 L7,1 L13,6 L7,11 Z" fill="#111827" stroke="#111827" stroke-width="1"/>
+  </marker>
+  <marker id="aggr" viewBox="0 0 18 12" markerWidth="18" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,6 L7,1 L13,6 L7,11 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+  </marker>
+  <marker id="circle" viewBox="0 0 12 12" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="5" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1040" height="670" fill="#FFFFFF"/>
+<rect x="110" y="80" width="800" height="440" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<rect x="110" y="80" width="250" height="46" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="235" y="100.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827" font-style="italic">«profile»</text>
+<text x="235" y="119.616" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="15.6" text-anchor="middle" fill="#111827" font-weight="500">Архитектура ИС</text>
+<rect x="160" y="190" width="330" height="140" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="325" y="216.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827" font-style="italic">«stereotype»</text>
+<text x="325" y="237.61599999999999" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="15.6" text-anchor="middle" fill="#111827" font-weight="500">externalService</text>
+<line x1="160" y1="248" x2="490" y2="248" stroke="#111827" stroke-width="1.5"/>
+<text x="172" y="272.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827">+ provider: String</text>
+<text x="172" y="292.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827">+ criticality: String</text>
+<rect x="160" y="370" width="330" height="100" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="325" y="396.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827" font-style="italic">«stereotype»</text>
+<text x="325" y="417.616" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="15.6" text-anchor="middle" fill="#111827" font-weight="500">audited</text>
+<line x1="160" y1="426" x2="490" y2="426" stroke="#111827" stroke-width="1.5"/>
+<text x="172" y="452.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827">+ level: String</text>
+<rect x="700" y="190" width="180" height="84" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="790" y="214.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827" font-style="italic">«metaclass»</text>
+<text x="790" y="237.61599999999999" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="15.6" text-anchor="middle" fill="#111827" font-weight="500">Component</text>
+<rect x="700" y="350" width="180" height="84" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="790" y="374.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827" font-style="italic">«metaclass»</text>
+<text x="790" y="397.616" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="15.6" text-anchor="middle" fill="#111827" font-weight="500">Class</text>
+<line x1="490" y1="220" x2="700" y2="220" stroke="#111827" stroke-width="1.5" marker-end="url(#filled)"/>
+<text x="595" y="208.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827" stroke="#FFFFFF" stroke-width="5" paint-order="stroke" stroke-linejoin="round">«extension»</text>
+<path d="M490,420 L612,420 Q620,420 620,412 L620,400 Q620,392 628,392 L700,392" fill="none" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#filled)"/>
+<text x="500" y="410.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827">«extension»</text>
+<rect x="160" y="570" width="340" height="84" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="330" y="594.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827" font-style="italic">«externalService»</text>
+<text x="330" y="615.616" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="15.6" text-anchor="middle" fill="#111827" font-weight="500">Сервис единого входа</text>
+<text x="330" y="636.752" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.2" text-anchor="middle" fill="#111827">{provider = &quot;ITMO ID&quot;}</text>
+</svg>

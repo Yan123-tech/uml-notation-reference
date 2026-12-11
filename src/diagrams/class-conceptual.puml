@@ -1,0 +1,47 @@
+@startuml
+!include _style.puml
+hide circle
+hide empty members
+skinparam classAttributeIconSize 0
+
+abstract class "Пользователь" as User {
+  +ФИО: String
+  +email: String
+}
+class "Студент" as Student {
+  +номерГруппы: String
+}
+class "Преподаватель" as Teacher {
+  +кафедра: String
+}
+class "Расписание" as Schedule {
+  +период: DateRange
+}
+class "Интервал" as Slot {
+  +начало: DateTime
+  +конец: DateTime
+  +свободен(): Boolean
+}
+class "Запись" as Booking {
+  +создана: DateTime
+  +статус: СтатусЗаписи
+}
+enum "СтатусЗаписи" as Status <<enumeration>> {
+  создана
+  подтверждена
+  отменена
+}
+
+User <|-- Student
+User <|-- Teacher
+Teacher "1" -- "0..*" Schedule : публикует
+Schedule "1" *-- "1..*" Slot : содержит
+Slot "1" -- "0..1" Booking : активная
+Student "1" -- "0..*" Booking : создаёт
+Booking "0..*" -- "1" Status
+
+note right of Slot
+  {на интервал — не более
+  одной активной записи}
+end note
+@enduml

@@ -1,0 +1,1143 @@
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/jetbrains-mono';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --app-bg: #ffffff;
+    --app-paper: #f8fafc;
+    --app-line: #e2e8f0;
+    --app-line-strong: #cbd5e1;
+    --app-ink: #111827;
+    --app-muted: #4b5563;
+    --app-faint: #6b7280;
+    --app-accent: #111111;
+    --app-accent-soft: #f0f0f0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-paper font-sans text-[15px] text-ink antialiased;
+    font-feature-settings: 'cv05' 1, 'ss01' 1, 'calt' 1;
+  }
+
+  ::selection {
+    background: #e5e5e5;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--app-accent);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  /* ─── Оболочка ─────────────────────────────────────────────────────── */
+  .site-header {
+    @apply sticky top-0 z-30 border-b border-line bg-white;
+  }
+
+  .header-inner {
+    @apply mx-auto flex h-14 max-w-[1440px] items-center gap-2 px-3 sm:px-6;
+  }
+
+  .menu-trigger.p-button {
+    @apply -ml-1 text-muted;
+  }
+
+  .data-table.is-static .p-datatable-tbody > tr {
+    cursor: default;
+  }
+
+  .brand {
+    @apply flex items-baseline gap-2.5;
+  }
+
+  .brand-mark {
+    @apply font-mono text-[13px] font-medium uppercase tracking-[0.14em] text-ink;
+  }
+
+  .brand-title {
+    @apply hidden text-[13px] text-faint sm:inline;
+  }
+
+  .edition-tag.p-tag {
+    @apply border border-line bg-transparent font-mono text-[10px] uppercase tracking-[0.06em] text-faint;
+  }
+
+  .shell {
+    @apply mx-auto flex w-full max-w-[1440px];
+  }
+
+  .sidebar {
+    @apply w-[240px] shrink-0 border-r border-line;
+  }
+
+  .sidebar-inner {
+    @apply sticky top-14 h-[calc(100vh-3.5rem)] overflow-y-auto px-3 py-6;
+  }
+
+  .site-footer {
+    @apply border-t border-line;
+  }
+
+  .footer-inner {
+    @apply mx-auto flex max-w-[1440px] flex-wrap items-center gap-x-3 gap-y-1 px-4 py-5 text-[12px] text-faint sm:px-6;
+  }
+
+  .footer-dot {
+    @apply hidden h-3 w-px bg-line sm:block;
+  }
+
+  /* ─── Навигация ────────────────────────────────────────────────────── */
+  .side-link {
+    @apply mx-0 block rounded-md px-2.5 py-[7px] text-[13px] leading-snug text-muted transition-colors;
+  }
+
+  .side-link:hover {
+    background: #f1f5f9;
+    color: var(--app-ink);
+  }
+
+  .side-link.is-active {
+    background: var(--app-accent-soft);
+    color: var(--app-accent);
+    @apply font-medium;
+  }
+
+  .side-link-home {
+    @apply mb-5 text-ink;
+    @apply font-medium;
+  }
+
+  .side-group {
+    @apply mb-5;
+  }
+
+  .side-group-label {
+    @apply mb-1 flex items-center justify-between px-2.5 font-mono text-[10px] uppercase tracking-[0.1em] text-faint;
+  }
+
+  .side-group-count {
+    @apply text-[10px] font-normal text-faint/70;
+  }
+
+  .side-list {
+    @apply space-y-px;
+  }
+
+  .nav-drawer .p-drawer-header {
+    @apply border-b border-line px-4 py-3;
+  }
+
+  .nav-drawer .p-drawer-title {
+    @apply text-[13px] font-semibold;
+  }
+
+  .nav-drawer .p-drawer-content {
+    @apply px-3 py-5;
+  }
+
+  /* ─── Контент ──────────────────────────────────────────────────────── */
+  .page {
+    @apply mx-auto flex w-full max-w-[1180px] gap-10 px-5 py-9 sm:px-8 xl:px-10;
+  }
+
+  .article {
+    @apply min-w-0 max-w-[860px] flex-1;
+  }
+
+  .eyebrow {
+    @apply font-mono text-[10.5px] uppercase tracking-[0.1em] text-faint;
+  }
+
+  .page-crumbs.p-breadcrumb {
+    @apply mb-5 p-0;
+    background: transparent;
+  }
+
+  .page-crumbs .p-breadcrumb-item-label,
+  .page-crumbs .p-breadcrumb-item > a {
+    @apply font-mono text-[11px] uppercase tracking-[0.06em] text-faint transition-colors;
+  }
+
+  .page-crumbs .p-breadcrumb-item > a:hover {
+    color: var(--app-ink);
+  }
+
+  .page-crumbs .p-breadcrumb-item:last-child .p-breadcrumb-item-label {
+    color: var(--app-ink);
+  }
+
+  .page-crumbs .p-breadcrumb-separator {
+    @apply font-mono text-[11px] text-faint/60;
+  }
+
+  .doc-h2 {
+    @apply mb-5 mt-14 flex items-baseline justify-between gap-4 border-t border-line pt-8 text-[21px] font-semibold leading-tight tracking-[-0.01em] text-ink;
+  }
+
+  .section-index {
+    @apply font-mono text-[11px] font-normal tabular-nums tracking-normal text-faint/80;
+  }
+
+  .mobile-back {
+    @apply inline-flex font-mono text-[11px] uppercase tracking-[0.06em] text-faint transition-colors hover:text-ink;
+  }
+
+  .doc-h3 {
+    @apply mb-3 mt-9 text-[14px] font-semibold tracking-[0.01em] text-ink;
+  }
+
+  .doc-p {
+    @apply text-[15px] leading-[1.72] text-muted;
+  }
+
+  .doc-link {
+    @apply text-accent underline decoration-accent/30 underline-offset-2 transition-colors hover:decoration-accent;
+  }
+
+  .num-index {
+    @apply w-6 shrink-0 pt-[3px] font-mono text-[11px] tabular-nums text-faint;
+  }
+
+  /* ─── Карточки нотации ────────────────────────────────────────────── */
+  .notation-card.p-card {
+    @apply h-full overflow-hidden border border-line;
+    background: #ffffff;
+    box-shadow: none;
+    transition: border-color 160ms ease, background-color 160ms ease;
+  }
+
+  .notation-card.p-card:hover {
+    border-color: var(--app-line-strong);
+  }
+
+  .notation-card .p-card-header {
+    @apply border-b border-line px-4 py-3;
+    background: #fcfcfd;
+  }
+
+  .notation-card .p-card-body {
+    @apply flex h-full flex-col gap-0 p-0;
+  }
+
+  .notation-card .p-card-content {
+    @apply flex flex-1 flex-col gap-2 px-4 py-3.5;
+  }
+
+  .notation-card .glyph-frame {
+    @apply mx-auto flex h-[92px] w-full max-w-[250px] items-center justify-center;
+  }
+
+  .notation-card .card-title {
+    @apply text-[13.5px] font-semibold leading-snug text-ink;
+  }
+
+  .notation-card .card-meaning {
+    @apply text-[13px] leading-[1.5] text-muted;
+  }
+
+  .notation-card .card-when {
+    @apply mt-auto border-t border-line pt-2.5 text-[12.5px] leading-[1.5] text-faint;
+  }
+
+  .card-when-label {
+    @apply mr-1 font-mono text-[10px] uppercase tracking-[0.06em] text-faint/80;
+  }
+
+  /* ─── Просмотрщик диаграмм ────────────────────────────────────────── */
+  .diagram-card.p-card {
+    @apply overflow-hidden border border-line;
+    box-shadow: none;
+  }
+
+  .diagram-card .p-card-header {
+    @apply border-b border-line px-3 py-2;
+    background: var(--app-paper);
+  }
+
+  .diagram-card .p-card-body {
+    @apply p-0;
+  }
+
+  .diagram-card .p-card-content {
+    @apply p-0;
+  }
+
+  .viewer-toolbar {
+    @apply flex items-center justify-between gap-3;
+  }
+
+  .viewer-toolbar .p-button {
+    @apply h-8;
+  }
+
+  .viewer-toolbar .p-button-label {
+    white-space: nowrap;
+  }
+
+  .viewer-toolbar .toolbar-label {
+    @apply truncate font-mono text-[11px] uppercase tracking-[0.06em] text-faint;
+  }
+
+  .diagram-figure {
+    @apply my-6;
+  }
+
+  .diagram-caption {
+    @apply mt-2.5 px-0.5 text-[12.5px] leading-relaxed text-faint;
+  }
+
+  .diagram-viewport {
+    @apply relative overflow-hidden bg-white;
+    min-height: 180px;
+    touch-action: pan-y pinch-zoom;
+  }
+
+  .diagram-viewport.is-fill {
+    @apply h-full min-h-0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--app-paper);
+  }
+
+  .diagram-viewport.is-fill .diagram-canvas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+  }
+
+  .diagram-viewport.is-fill img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+  }
+
+  .diagram-canvas {
+    @apply w-full;
+    transform-origin: 0 0;
+    will-change: transform;
+  }
+
+  @media (min-width: 1280px) {
+    .diagram-figure {
+      width: calc(100% + 72px);
+      margin-left: -36px;
+    }
+  }
+
+  /* ─── Таблицы PrimeVue ────────────────────────────────────────────── */
+  .data-table.p-datatable {
+    @apply border border-line;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .data-table .p-datatable-table {
+    border-collapse: collapse;
+  }
+
+  .data-table .p-datatable-header-cell {
+    background: var(--app-paper);
+    border-bottom: 1px solid var(--app-line);
+    padding: 0.55rem 0.875rem;
+    font-family: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, monospace;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--app-faint);
+    text-align: left;
+  }
+
+  .data-table .p-datatable-tbody > tr > td {
+    border-bottom: 1px solid var(--app-line);
+    @apply align-top text-[13px] leading-[1.55] text-muted;
+  }
+
+  .data-table .p-datatable-tbody > tr:last-child > td {
+    border-bottom: 0;
+  }
+
+  .data-table .p-datatable-tbody > tr {
+    cursor: pointer;
+  }
+
+  .data-table .p-datatable-tbody > tr:hover > td {
+    background: #f8fafc;
+  }
+
+  .data-table .cell-title {
+    @apply text-[13.5px] font-medium leading-snug text-accent;
+    text-decoration: underline;
+    text-decoration-color: #d4d4d4;
+    text-underline-offset: 3px;
+  }
+
+  .data-table .p-datatable-tbody > tr:hover .cell-title {
+    text-decoration-color: #111111;
+  }
+
+  .data-table .cell-strong {
+    @apply text-ink;
+  }
+
+  .data-table .cell-mono {
+    @apply font-mono text-[12px] text-ink;
+  }
+
+  /* ─── Блоки примера ───────────────────────────────────────────────── */
+  .task-card.p-card {
+    @apply border border-line;
+    background: var(--app-paper);
+    box-shadow: none;
+  }
+
+  .task-card .p-card-content {
+    @apply px-5 py-4;
+  }
+
+  .task-label {
+    @apply font-mono text-[10px] uppercase tracking-[0.08em] text-faint;
+  }
+
+  .task-text {
+    @apply mt-2 max-w-[760px] text-[14px] leading-[1.7] text-ink;
+  }
+
+  .decision-item {
+    @apply flex gap-3;
+  }
+
+  .decision-bullet {
+    @apply mt-[9px] h-1 w-1 shrink-0 rounded-full bg-lineStrong;
+  }
+
+  .mistake-list {
+    @apply border-y border-line;
+  }
+
+  .mistake-item {
+    @apply flex gap-3 border-b border-line py-3.5 last:border-b-0;
+  }
+
+  .related-chip {
+    @apply inline-flex items-center rounded-md border border-line bg-block px-2.5 py-1 text-[12.5px] text-muted transition-colors hover:border-lineStrong hover:text-ink;
+  }
+
+  .pager {
+    @apply block rounded-md border border-line px-4 py-3 transition-colors hover:border-lineStrong;
+  }
+
+  .pager-label {
+    @apply font-mono text-[10px] uppercase tracking-[0.07em] text-faint;
+  }
+
+  .pager-title {
+    @apply mt-1 block text-[13px] font-medium text-ink;
+  }
+
+  .pager:hover .pager-title {
+    color: var(--app-accent);
+  }
+
+  /* ─── Полноэкранный просмотр ──────────────────────────────────────── */
+  .diagram-dialog.p-dialog {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .diagram-dialog.p-dialog .p-dialog-header {
+    padding: 0.85rem 1.1rem;
+    border-bottom: 1px solid var(--app-line);
+  }
+
+  .diagram-dialog.p-dialog .p-dialog-title {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--app-muted);
+  }
+
+  .diagram-dialog.p-dialog .p-dialog-content {
+    flex: 1 1 auto;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .diagram-dialog.p-dialog .p-dialog-close-button.p-button {
+    width: 2rem;
+    height: 2rem;
+    border: 1px solid var(--app-line);
+    color: var(--app-muted);
+  }
+
+  .diagram-dialog.p-dialog .p-dialog-close-button.p-button:hover {
+    background: var(--app-paper);
+    color: var(--app-ink);
+  }
+
+  .note-chip {
+    @apply inline-flex items-center gap-1.5 rounded border border-line bg-block px-2 py-0.5 font-mono text-[10.5px] text-muted;
+  }
+}
+
+@media print {
+  header,
+  aside,
+  footer,
+  .diagram-figure .p-button,
+  .scroll-top {
+    display: none !important;
+  }
+  .page {
+    display: block;
+    max-width: none;
+  }
+}
+
+
+/* ─── Overrides for PrimeVue roots without our own class ─────────────── */
+.p-scrolltop.p-button {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--app-line);
+  background: #ffffff;
+  color: var(--app-ink);
+  box-shadow: none;
+}
+
+.p-scrolltop.p-button:hover {
+  background: var(--app-paper);
+  border-color: var(--app-line-strong);
+}
+
+
+/* ─── Компактная панель диаграммы на телефоне ───────────────────────── */
+@media (max-width: 639px) {
+  .viewer-toolbar .toolbar-label {
+    display: none;
+  }
+
+  .viewer-toolbar .p-button-label {
+    display: none;
+  }
+
+  .viewer-toolbar .p-button {
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+  }
+
+  .viewer-toolbar .p-button .p-button-icon {
+    margin: 0;
+  }
+
+  /* На телефоне диаграмма открывается по высоте: текст читается сразу,
+     а по ширине схема прокручивается перетаскиванием. */
+  .diagram-viewport.is-fill {
+    align-items: center;
+    padding-top: 0;
+  }
+
+  .diagram-viewport.is-fill .diagram-canvas {
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  .diagram-viewport.is-fill img {
+    height: 100%;
+    width: auto;
+    max-width: none;
+    max-height: 100%;
+  }
+
+  .p-scrolltop.p-button {
+    display: none;
+  }
+
+  .diagram-dialog.p-dialog .p-dialog-header {
+    padding: 0.7rem 0.9rem;
+  }
+
+  .diagram-dialog.p-dialog .p-dialog-title {
+    font-size: 12.5px;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   Fluent 2: непрозрачные слои, мягкие тени, скругления и фокусные рамки.
+   Никакого blur и полупрозрачных поверхностей — глубина строится
+   иерархией фона, карточек и теней.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --app-bg: #f3f3f3;
+  --app-paper: #ffffff;
+  --app-surface: #fafafa;
+  --app-line: #e5e5e5;
+  --app-line-strong: #d1d1d1;
+  --app-ink: #242424;
+  --app-muted: #4b5563;
+  --app-faint: #6b7280;
+  --app-accent: #111111;
+  --app-accent-hover: #000000;
+  --app-accent-active: #000000;
+  --app-accent-soft: #f0f0f0;
+  --app-accent-border: #d4d4d4;
+  --fluent-shadow-2: 0 1px 2px rgba(0, 0, 0, 0.06), 0 2px 4px rgba(0, 0, 0, 0.04);
+  --fluent-shadow-4: 0 2px 4px rgba(0, 0, 0, 0.07), 0 4px 8px rgba(0, 0, 0, 0.05);
+  --fluent-shadow-8: 0 4px 8px rgba(0, 0, 0, 0.08), 0 8px 16px rgba(0, 0, 0, 0.06);
+  --fluent-shadow-16: 0 8px 16px rgba(0, 0, 0, 0.1), 0 16px 32px rgba(0, 0, 0, 0.08);
+  --fluent-ease: cubic-bezier(0.33, 0, 0.67, 1);
+}
+
+html {
+  background: var(--app-bg);
+}
+
+body {
+  background:
+    radial-gradient(1100px 520px at 12% -8%, #fbfbfb 0%, rgba(251, 251, 251, 0) 60%),
+    var(--app-bg);
+  background-attachment: fixed;
+}
+
+body {
+  color: var(--app-ink);
+}
+
+/* ─── Оболочка ─────────────────────────────────────────────────────── */
+/* Серая полоса на всю ширину гасит контент, а внутри — скруглённая карточка шапки. */
+.site-header {
+  top: 0;
+  z-index: 40;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 12px 16px 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--app-bg);
+  box-shadow: none;
+  overflow: visible;
+}
+
+.site-header::before {
+  display: none;
+}
+
+.header-inner {
+  height: 56px;
+  max-width: 1408px;
+  margin: 0 auto;
+  padding: 0 16px;
+  border: 1px solid var(--app-line);
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: var(--fluent-shadow-2);
+}
+
+.shell {
+  max-width: 1408px;
+  padding: 20px 16px 0;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.sidebar {
+  position: sticky;
+  top: 72px;
+  width: 248px;
+  height: auto;
+  max-height: calc(100vh - 104px);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+.sidebar-inner {
+  position: static;
+  height: auto;
+  max-height: calc(100vh - 104px);
+  padding: 0 4px 0 0;
+}
+
+.site-footer {
+  margin-top: 32px;
+  border-top: 1px solid var(--app-line);
+  background: var(--app-surface);
+}
+
+.footer-inner {
+  max-width: 1408px;
+}
+
+/* ─── Навигация ────────────────────────────────────────────────────── */
+.side-link {
+  position: relative;
+  border-radius: 6px;
+  padding: 7px 10px;
+  color: #4b5563;
+  transition: background-color 140ms var(--fluent-ease), color 140ms var(--fluent-ease),
+    box-shadow 140ms var(--fluent-ease);
+}
+
+.side-link:hover {
+  background: #eaeaea;
+  color: var(--app-ink);
+}
+
+.side-link.is-active {
+  border-left: 3px solid var(--app-accent);
+  padding-left: 7px;
+  background: #ffffff;
+  color: var(--app-accent);
+  box-shadow: var(--fluent-shadow-2);
+}
+
+.side-link.is-active:hover {
+  background: #ffffff;
+}
+
+.side-group-label {
+  color: var(--app-faint);
+}
+
+/* ─── Лист статьи, главная и оглавление ────────────────────────────── */
+.page {
+  max-width: 1280px;
+  gap: 16px;
+  padding: 0 0 40px;
+}
+
+.article {
+  max-width: 900px;
+  padding: 40px 44px 48px;
+  border: 1px solid var(--app-line);
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: var(--fluent-shadow-2);
+}
+
+.home-sheet {
+  margin-top: 0;
+  border: 1px solid var(--app-line);
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: var(--fluent-shadow-2);
+}
+
+.toc-panel {
+  top: 72px;
+  padding: 16px 14px;
+  border: 1px solid var(--app-line);
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: var(--fluent-shadow-2);
+}
+
+/* ─── Карточки ─────────────────────────────────────────────────────── */
+.p-card,
+.notation-card.p-card,
+.diagram-card.p-card,
+.task-card.p-card {
+  border: 1px solid var(--app-line);
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: none;
+  transition: border-color 140ms var(--fluent-ease);
+}
+
+.notation-card.p-card:hover {
+  border-color: var(--app-line-strong);
+}
+
+.notation-card .p-card-header,
+.diagram-card .p-card-header {
+  border-bottom: 1px solid var(--app-line);
+  background: var(--app-surface);
+}
+
+.diagram-card .p-card-header {
+  background: var(--app-surface);
+}
+
+.task-card.p-card {
+  background: var(--app-surface);
+  box-shadow: none;
+}
+
+.article,
+.home-sheet {
+  contain: paint;
+  will-change: scroll-position;
+}
+
+/* ─── Таблицы ──────────────────────────────────────────────────────── */
+.data-table.p-datatable {
+  border: 1px solid var(--app-line);
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: var(--fluent-shadow-2);
+}
+
+.data-table .p-datatable-header-cell {
+  background: var(--app-surface);
+  border-bottom: 1px solid var(--app-line);
+  color: #616161;
+}
+
+.data-table .p-datatable-tbody > tr > td {
+  border-bottom: 1px solid #ececec;
+  color: #3b3b3b;
+}
+
+.data-table .p-datatable-tbody > tr:hover > td {
+  background: #f5f5f5;
+}
+
+/* ─── Кнопки и теги ────────────────────────────────────────────────── */
+#app .p-button {
+  border-radius: 6px;
+  box-shadow: none;
+  transition: background-color 140ms var(--fluent-ease), border-color 140ms var(--fluent-ease),
+    box-shadow 140ms var(--fluent-ease);
+}
+
+#app .p-button.p-button-outlined {
+  border-color: var(--app-line-strong);
+  background: #ffffff;
+  color: var(--app-ink);
+}
+
+#app .p-button.p-button-outlined:hover {
+  border-color: var(--app-accent);
+  background: var(--app-accent-soft);
+  color: var(--app-accent-active);
+}
+
+#app .p-tag {
+  border-radius: 4px;
+}
+
+.edition-tag.p-tag {
+  border-color: var(--app-line-strong);
+  background: #ffffff;
+  color: var(--app-faint);
+}
+
+/* ─── Диалог, меню, кнопка «наверх» ───────────────────────────────── */
+.p-dialog-mask {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.p-dialog-mask .p-dialog {
+  border: 1px solid var(--app-line);
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: var(--fluent-shadow-16);
+}
+
+.p-dialog .p-dialog-header {
+  border-bottom: 1px solid var(--app-line);
+  background: #ffffff;
+}
+
+.p-dialog .p-dialog-close-button.p-button {
+  border: 1px solid var(--app-line-strong);
+  background: #ffffff;
+}
+
+.p-drawer {
+  border-right: 1px solid var(--app-line);
+  background: #ffffff;
+  box-shadow: var(--fluent-shadow-16);
+}
+
+.p-drawer .p-drawer-header {
+  border-bottom: 1px solid var(--app-line);
+}
+
+#app .p-scrolltop.p-button {
+  border: 1px solid var(--app-line-strong);
+  background: #ffffff;
+  color: var(--app-ink);
+  box-shadow: var(--fluent-shadow-4);
+}
+
+#app .p-scrolltop.p-button:hover {
+  background: var(--app-surface);
+  border-color: var(--app-accent);
+  color: var(--app-accent);
+}
+
+/* ─── Полноэкранная диаграмма ─────────────────────────────────────── */
+.diagram-viewport.is-fill {
+  background: var(--app-surface);
+}
+
+.diagram-viewport.is-fill img {
+  border-radius: 8px;
+  box-shadow: var(--fluent-shadow-4);
+  background: #ffffff;
+}
+
+/* ─── Мобильная плотность ──────────────────────────────────────────── */
+@media (max-width: 639px) {
+  .site-header {
+    top: 0;
+    width: calc(100% - 16px);
+    margin: 8px auto 0;
+    padding: 0 12px;
+    border-radius: 10px;
+  }
+
+  .header-inner {
+    height: 52px;
+    border-radius: 10px;
+    padding: 0 12px;
+  }
+
+  .shell {
+    padding: 16px 8px 0;
+    gap: 0;
+  }
+
+  .page {
+    padding: 0 0 28px;
+  }
+
+  .article {
+    padding: 24px 18px 30px;
+    border-radius: 10px;
+  }
+
+  .home-sheet {
+    border-radius: 10px;
+  }
+
+  .p-dialog-mask .p-dialog {
+    border-radius: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .notation-card.p-card:hover {
+    transform: none;
+  }
+}
+
+@media print {
+  .site-header,
+  .sidebar,
+  .article,
+  .home-sheet,
+  .toc-panel,
+  .p-card {
+    background: #ffffff !important;
+    box-shadow: none !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   Оболочка приложения: шапка неподвижна, основной тайл прокручивается
+   внутри себя, зазор между шапкой и тайлом сохраняется.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  overflow: hidden;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.site-header {
+  position: relative;
+  top: auto;
+  flex: 0 0 auto;
+}
+
+.shell {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  padding: 16px 16px 0;
+  align-items: stretch;
+}
+
+.sidebar {
+  position: relative;
+  top: auto;
+  height: 100%;
+  max-height: none;
+  overflow-y: auto;
+}
+
+.sidebar-inner {
+  height: auto;
+  max-height: none;
+  overflow: visible;
+}
+
+.main-column {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.page {
+  height: 100%;
+  min-height: 0;
+  padding: 0 0 16px;
+}
+
+.article {
+  height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scroll-padding-top: 16px;
+}
+
+.toc-panel {
+  position: static;
+  top: auto;
+  max-height: 100%;
+  overflow-y: auto;
+}
+
+.home-sheet {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scroll-padding-top: 16px;
+  padding: 32px 40px 40px;
+}
+
+.site-footer {
+  flex: 0 0 auto;
+  margin-top: 0;
+}
+
+.footer-inner {
+  padding: 12px 16px 14px;
+}
+
+.scroll-top.p-button {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 50;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--app-line-strong);
+  background: #ffffff;
+  color: var(--app-ink);
+  box-shadow: var(--fluent-shadow-4);
+}
+
+.scroll-top.p-button:hover {
+  background: var(--app-surface);
+  border-color: var(--app-ink);
+  color: var(--app-ink);
+}
+
+@media (max-width: 639px) {
+  .shell {
+    padding: 8px 8px 0;
+  }
+
+  .page {
+    padding-bottom: 12px;
+  }
+
+  .article {
+    padding: 24px 18px 30px;
+  }
+
+  .home-sheet {
+    padding: 24px 18px 30px;
+  }
+
+  .footer-inner {
+    padding: 8px 12px;
+  }
+
+  .scroll-top.p-button {
+    right: 16px;
+    bottom: 16px;
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* Скроллбар тайлов скрыт: прокрутка остаётся, визуального ползунка нет. */
+.article,
+.home-sheet,
+.sidebar,
+.toc-panel {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.article::-webkit-scrollbar,
+.home-sheet::-webkit-scrollbar,
+.sidebar::-webkit-scrollbar,
+.toc-panel::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+/* Футер — на той же серой подложке, без отдельной полосы и разделителя. */
+.site-footer {
+  border-top: 0;
+  border-bottom: 0;
+  background: transparent;
+}
+
+.footer-inner {
+  padding: 12px 16px 14px;
+}
+
+/* Строки сводной таблицы кликабельны по всей площади. */
+.data-table:not(.is-static) .p-datatable-tbody > tr {
+  cursor: pointer;
+}

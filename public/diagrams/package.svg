@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="540" viewBox="0 0 1040 540" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" role="img">
+<defs>
+  <marker id="open" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14" fill="none" stroke="#111827" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+  <marker id="filled" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14 Z" fill="#111827" stroke="#111827" stroke-width="1"/>
+  </marker>
+  <marker id="inherit" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+  </marker>
+  <marker id="comp" viewBox="0 0 18 12" markerWidth="18" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,6 L7,1 L13,6 L7,11 Z" fill="#111827" stroke="#111827" stroke-width="1"/>
+  </marker>
+  <marker id="aggr" viewBox="0 0 18 12" markerWidth="18" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,6 L7,1 L13,6 L7,11 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+  </marker>
+  <marker id="circle" viewBox="0 0 12 12" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="5" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1040" height="540" fill="#FFFFFF"/>
+<path d="M90,126 L90,120 L118,120 L126,130 L300,130 L300,210 L90,210 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+<text x="195" y="175.61599999999999" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="15.6" text-anchor="middle" fill="#111827" font-weight="500">Веб-интерфейс</text>
+<path d="M380,126 L380,120 L408,120 L416,130 L600,130 L600,210 L380,210 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+<text x="490" y="175.61599999999999" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="15.6" text-anchor="middle" fill="#111827" font-weight="500">Приложение</text>
+<path d="M700,126 L700,120 L728,120 L736,130 L940,130 L940,210 L700,210 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+<text x="820" y="175.61599999999999" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="15.6" text-anchor="middle" fill="#111827" font-weight="500">Предметная область</text>
+<path d="M380,366 L380,360 L408,360 L416,370 L600,370 L600,450 L380,450 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+<text x="490" y="415.616" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="15.6" text-anchor="middle" fill="#111827" font-weight="500">Инфраструктура</text>
+<line x1="300" y1="165" x2="380" y2="165" stroke="#111827" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#open)"/>
+<text x="340" y="152.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827" stroke="#FFFFFF" stroke-width="5" paint-order="stroke" stroke-linejoin="round">«use»</text>
+<line x1="600" y1="165" x2="700" y2="165" stroke="#111827" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#open)"/>
+<text x="650" y="152.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827" stroke="#FFFFFF" stroke-width="5" paint-order="stroke" stroke-linejoin="round">«use»</text>
+<line x1="490" y1="210" x2="490" y2="360" stroke="#111827" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#open)"/>
+<text x="502" y="292.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827">«import»</text>
+<path d="M600,405 L812,405 Q820,405 820,397 L820,210" fill="none" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter" stroke-dasharray="5,4" marker-end="url(#open)"/>
+<text x="800" y="396.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="end" fill="#111827" stroke="#FFFFFF" stroke-width="5" paint-order="stroke" stroke-linejoin="round">«use»</text>
+</svg>

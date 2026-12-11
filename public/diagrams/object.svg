@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="580" viewBox="0 0 1060 580" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" role="img">
+<defs>
+  <marker id="open" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14" fill="none" stroke="#111827" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+  <marker id="filled" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14 Z" fill="#111827" stroke="#111827" stroke-width="1"/>
+  </marker>
+  <marker id="inherit" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+  </marker>
+  <marker id="comp" viewBox="0 0 18 12" markerWidth="18" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,6 L7,1 L13,6 L7,11 Z" fill="#111827" stroke="#111827" stroke-width="1"/>
+  </marker>
+  <marker id="aggr" viewBox="0 0 18 12" markerWidth="18" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,6 L7,1 L13,6 L7,11 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+  </marker>
+  <marker id="circle" viewBox="0 0 12 12" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="5" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1060" height="580" fill="#FFFFFF"/>
+<rect x="40" y="120" width="276" height="34" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="178" y="142.184" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="14.399999999999999" text-anchor="middle" fill="#111827" font-weight="500" text-decoration="underline">расписание : Расписание</text>
+<line x1="40" y1="154" x2="316" y2="154" stroke="#111827" stroke-width="1.5"/>
+<text x="52" y="176.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827">период = 14–18 сентября</text>
+<rect x="40" y="120" width="276" height="66" fill="none" stroke="#111827" stroke-width="1.5"/>
+<rect x="410" y="120" width="250" height="34" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="535" y="142.184" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="14.399999999999999" text-anchor="middle" fill="#111827" font-weight="500" text-decoration="underline">интервал : Интервал</text>
+<line x1="410" y1="154" x2="660" y2="154" stroke="#111827" stroke-width="1.5"/>
+<text x="422" y="176.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827">начало = 2026-09-14 10:00</text>
+<text x="422" y="196.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827">конец = 2026-09-14 10:30</text>
+<rect x="410" y="120" width="250" height="86" fill="none" stroke="#111827" stroke-width="1.5"/>
+<rect x="760" y="120" width="240" height="34" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="880" y="142.184" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="14.399999999999999" text-anchor="middle" fill="#111827" font-weight="500" text-decoration="underline">запись : Запись</text>
+<line x1="760" y1="154" x2="1000" y2="154" stroke="#111827" stroke-width="1.5"/>
+<text x="772" y="176.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827">статус = подтверждена</text>
+<text x="772" y="196.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827">создана = 2026-09-13 18:20</text>
+<rect x="760" y="120" width="240" height="86" fill="none" stroke="#111827" stroke-width="1.5"/>
+<rect x="410" y="400" width="250" height="34" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="535" y="422.184" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="14.399999999999999" text-anchor="middle" fill="#111827" font-weight="500" text-decoration="underline">студент : Студент</text>
+<line x1="410" y1="434" x2="660" y2="434" stroke="#111827" stroke-width="1.5"/>
+<text x="422" y="456.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827">ФИО = Иванов И. И.</text>
+<text x="422" y="476.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827">группа = M3311</text>
+<rect x="410" y="400" width="250" height="86" fill="none" stroke="#111827" stroke-width="1.5"/>
+<line x1="316" y1="168" x2="410" y2="168" stroke="#111827" stroke-width="1.5"/>
+<text x="363" y="154.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827" stroke="#FFFFFF" stroke-width="5" paint-order="stroke" stroke-linejoin="round">содержит</text>
+<line x1="660" y1="168" x2="760" y2="168" stroke="#111827" stroke-width="1.5"/>
+<text x="710" y="154.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827" stroke="#FFFFFF" stroke-width="5" paint-order="stroke" stroke-linejoin="round">активная</text>
+<path d="M535,400 L535,308 Q535,300 543,300 L872,300 Q880,300 880,292 L880,196" fill="none" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+<text x="700" y="290.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827" stroke="#FFFFFF" stroke-width="5" paint-order="stroke" stroke-linejoin="round">создал</text>
+</svg>

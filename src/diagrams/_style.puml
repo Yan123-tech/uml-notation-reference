@@ -1,0 +1,30 @@
+' Общий «бумажный» стиль всех диаграмм справочника.
+' Подключается через !include в каждый файл.
+!theme plain
+skinparam shadowing false
+skinparam monochrome true
+skinparam defaultFontName Inter
+skinparam defaultFontSize 13
+skinparam defaultFontStyle normal
+skinparam ArrowColor #111827
+skinparam ArrowThickness 1.5
+skinparam lineType ortho
+skinparam BackgroundColor #FFFFFF
+skinparam ActivityBackgroundColor #FFFFFF
+skinparam ActivityBorderColor #111827
+skinparam ActivityDiamondBackgroundColor #FFFFFF
+skinparam ActivityDiamondBorderColor #111827
+skinparam StateBackgroundColor #FFFFFF
+skinparam StateBorderColor #111827
+skinparam ClassBackgroundColor #FFFFFF
+skinparam ClassBorderColor #111827
+skinparam ObjectBackgroundColor #FFFFFF
+skinparam ComponentBackgroundColor #FFFFFF
+skinparam NodeBackgroundColor #FFFFFF
+skinparam ArtifactBackgroundColor #FFFFFF
+skinparam UsecaseBackgroundColor #FFFFFF
+skinparam PackageBackgroundColor #FFFFFF
+skinparam ParticipantBackgroundColor #FFFFFF
+skinparam NoteBackgroundColor #FFFFFF
+skinparam sequenceGroupBackgroundColor #FFFFFF
+skinparam sequenceGroupBorderColor #111827

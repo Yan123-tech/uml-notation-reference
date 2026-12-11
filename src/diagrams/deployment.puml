@@ -1,0 +1,18 @@
+@startuml
+!include _style.puml
+left to right direction
+skinparam nodeFontStyle normal
+
+node "Рабочая станция" <<device>> as WS {
+  node "Браузер" <<executionEnvironment>> as BR
+}
+node "Сервер приложений" <<device>> as SRV {
+  node "JVM" <<executionEnvironment>> as JVM {
+    artifact "booking-service.jar" as JAR <<artifact>>
+  }
+}
+node "PostgreSQL" <<executionEnvironment>> as DB
+
+BR -- JVM : HTTPS
+JVM -- DB : TCP 5432
+@enduml

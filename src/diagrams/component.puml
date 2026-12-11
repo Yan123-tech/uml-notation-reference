@@ -1,0 +1,21 @@
+@startuml
+!include _style.puml
+left to right direction
+skinparam componentStyle uml2
+
+component "Веб-клиент" as WEB
+component "API записи" as API
+component "Сервис уведомлений" as NOTIF
+component "Сервис единого входа" as SSO <<externalService>>
+
+interface "BookingAPI" as BAPI
+interface "NotificationGateway" as NG
+interface "TokenService" as TOK
+
+API -up-() BAPI
+NOTIF -up-() NG
+SSO -up-() TOK
+WEB ..> BAPI : <<use>>
+API ..> NG : <<use>>
+API ..> TOK : <<use>>
+@enduml

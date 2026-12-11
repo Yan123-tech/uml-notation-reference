@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="660" viewBox="0 0 1120 660" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" role="img">
+<defs>
+  <marker id="open" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14" fill="none" stroke="#111827" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+  <marker id="filled" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14 Z" fill="#111827" stroke="#111827" stroke-width="1"/>
+  </marker>
+  <marker id="inherit" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+  </marker>
+  <marker id="comp" viewBox="0 0 18 12" markerWidth="18" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,6 L7,1 L13,6 L7,11 Z" fill="#111827" stroke="#111827" stroke-width="1"/>
+  </marker>
+  <marker id="aggr" viewBox="0 0 18 12" markerWidth="18" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,6 L7,1 L13,6 L7,11 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+  </marker>
+  <marker id="circle" viewBox="0 0 12 12" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="5" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1120" height="660" fill="#FFFFFF"/>
+<rect x="180" y="90" width="780" height="490" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<rect x="180" y="90" width="220" height="40" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="197" y="115.616" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="15.6" text-anchor="start" fill="#111827" font-weight="500">BookingService</text>
+<rect x="270" y="190" width="280" height="80" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="410" y="235.184" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="14.399999999999999" text-anchor="middle" fill="#111827">handler : BookingHandler</text>
+<rect x="270" y="440" width="280" height="80" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="410" y="485.184" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="14.399999999999999" text-anchor="middle" fill="#111827">repo : IntervalRepository</text>
+<rect x="620" y="440" width="260" height="80" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="750" y="485.184" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="14.399999999999999" text-anchor="middle" fill="#111827">notifier : NotificationSender</text>
+<rect x="173" y="233" width="14" height="14" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<rect x="953" y="473" width="14" height="14" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="196" y="218.32" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="12" text-anchor="start" fill="#4B5563">booking</text>
+<text x="940" y="460.32" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="12" text-anchor="end" fill="#4B5563">notify</text>
+<line x1="187" y1="240" x2="270" y2="240" stroke="#111827" stroke-width="1.5" marker-end="url(#open)"/>
+<line x1="880" y1="480" x2="953" y2="480" stroke="#111827" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M401,270 A9,9 0 0 1 419,270" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+<circle cx="410" cy="440" r="7" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<line x1="410" y1="270" x2="410" y2="433" stroke="#111827" stroke-width="1.5"/>
+<line x1="173" y1="240" x2="132" y2="240" stroke="#111827" stroke-width="1.5"/>
+<circle cx="120" cy="240" r="9" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<text x="120" y="272.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827">BookingAPI</text>
+<line x1="967" y1="480" x2="1008" y2="480" stroke="#111827" stroke-width="1.5"/>
+<path d="M1008,468 A12,12 0 0 1 1008,492" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+<text x="1030" y="515.888" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="10.799999999999999" text-anchor="middle" fill="#111827">Notification</text>
+<text x="1030" y="529.888" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="10.799999999999999" text-anchor="middle" fill="#111827">Gateway</text>
+</svg>

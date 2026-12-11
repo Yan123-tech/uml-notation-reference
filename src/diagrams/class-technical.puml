@@ -1,0 +1,37 @@
+@startuml
+!include _style.puml
+hide circle
+hide empty members
+skinparam classAttributeIconSize 0
+
+interface "BookingUseCase" as UC <<interface>> {
+  +создать(команда): Результат
+}
+class "BookingController" as Ctrl {
+  +создать(dto): Ответ
+}
+class "BookingService" as Svc {
+  +создать(команда): Запись
+}
+class "IntervalRepository" as Repo {
+  +найтиСвободный(id): Интервал
+}
+interface "NotificationSender" as NS <<interface>> {
+  +отправить(запись)
+}
+class "MailNotificationSender" as Mail {
+  +отправить(запись)
+}
+class "Запись" as Booking {
+  -id: UUID
+  -статус: СтатусЗаписи
+  +подтвердить()
+}
+
+Ctrl ..|> UC
+Ctrl ..> Svc : <<use>>
+Svc ..> Repo : <<use>>
+Svc ..> NS : <<use>>
+Mail ..|> NS
+Svc ..> Booking : <<create>>
+@enduml

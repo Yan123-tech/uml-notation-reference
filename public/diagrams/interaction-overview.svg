@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" role="img">
+<defs>
+  <marker id="open" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14" fill="none" stroke="#111827" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+  <marker id="filled" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14 Z" fill="#111827" stroke="#111827" stroke-width="1"/>
+  </marker>
+  <marker id="inherit" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,2 L15,8 L1,14 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+  </marker>
+  <marker id="comp" viewBox="0 0 18 12" markerWidth="18" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,6 L7,1 L13,6 L7,11 Z" fill="#111827" stroke="#111827" stroke-width="1"/>
+  </marker>
+  <marker id="aggr" viewBox="0 0 18 12" markerWidth="18" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1,6 L7,1 L13,6 L7,11 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+  </marker>
+  <marker id="circle" viewBox="0 0 12 12" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="5" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1200" height="780" fill="#FFFFFF"/>
+<rect x="60" y="40" width="1080" height="700" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<path d="M60,40 L112,40 L122,56 L60,56 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+<text x="68" y="52.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827" font-style="italic">sd</text>
+<text x="140" y="53.184" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="14.399999999999999" text-anchor="start" fill="#111827" font-weight="500">Запись на консультацию</text>
+<circle cx="150" cy="150" r="8" fill="#111827" stroke="#111827" stroke-width="1.5"/>
+<line x1="158" y1="150" x2="280" y2="150" stroke="#111827" stroke-width="1.5" marker-end="url(#filled)"/>
+<rect x="280" y="105" width="360" height="90" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<path d="M280,105 L322,105 L332,121 L280,121 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+<text x="287" y="117.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827" font-style="italic">ref</text>
+<text x="460" y="155.61599999999999" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="15.6" text-anchor="middle" fill="#111827">Проверить доступность интервала</text>
+<polygon points="780,105 875,150 780,195 685,150" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+<text x="780" y="154.32" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#111827" stroke="#FFFFFF" stroke-width="5" paint-order="stroke" stroke-linejoin="round">интервал свободен?</text>
+<line x1="640" y1="150" x2="685" y2="150" stroke="#111827" stroke-width="1.5" marker-end="url(#filled)"/>
+<rect x="940" y="105" width="190" height="90" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<path d="M940,105 L982,105 L992,121 L940,121 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+<text x="947" y="117.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827" font-style="italic">ref</text>
+<text x="1035" y="154.32" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#111827">Сообщить об отказе</text>
+<line x1="875" y1="150" x2="940" y2="150" stroke="#111827" stroke-width="1.5" marker-end="url(#filled)"/>
+<text x="872" y="140.32" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#111827" stroke="#FFFFFF" stroke-width="5" paint-order="stroke" stroke-linejoin="round">[нет]</text>
+<line x1="1035" y1="195" x2="1035" y2="246" stroke="#111827" stroke-width="1.5" marker-end="url(#filled)"/>
+<circle cx="1035" cy="260" r="11" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<line x1="1027" y1="252" x2="1043" y2="268" stroke="#111827" stroke-width="1.5"/>
+<line x1="1043" y1="252" x2="1027" y2="268" stroke="#111827" stroke-width="1.5"/>
+<path d="M780,195 L780,228 Q780,236 772,236 L453,236 Q445,236 445,244 L445,270" fill="none" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#filled)"/>
+<text x="792" y="226.32" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="12" text-anchor="start" fill="#111827">[да]</text>
+<rect x="280" y="270" width="330" height="90" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<path d="M280,270 L322,270 L332,286 L280,286 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+<text x="287" y="282.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827" font-style="italic">ref</text>
+<text x="445" y="320.616" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="15.6" text-anchor="middle" fill="#111827">Создать запись</text>
+<line x1="445" y1="360" x2="445" y2="410" stroke="#111827" stroke-width="1.5" marker-end="url(#filled)"/>
+<rect x="330" y="410" width="450" height="8" fill="#111827" stroke="#111827" stroke-width="1.5"/>
+<line x1="365" y1="418" x2="365" y2="460" stroke="#111827" stroke-width="1.5" marker-end="url(#filled)"/>
+<line x1="745" y1="418" x2="745" y2="460" stroke="#111827" stroke-width="1.5" marker-end="url(#filled)"/>
+<rect x="200" y="460" width="290" height="80" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<path d="M200,460 L242,460 L252,476 L200,476 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+<text x="207" y="472.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827" font-style="italic">ref</text>
+<text x="345" y="504.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827">Уведомить студента</text>
+<rect x="600" y="460" width="330" height="80" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<path d="M600,460 L642,460 L652,476 L600,476 Z" fill="#FFFFFF" stroke="#111827" stroke-width="1.5" stroke-linejoin="miter"/>
+<text x="607" y="472.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="start" fill="#111827" font-style="italic">ref</text>
+<text x="765" y="504.752" font-family="Inter, -apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13.2" text-anchor="middle" fill="#111827">Уведомить преподавателя</text>
+<line x1="345" y1="540" x2="345" y2="610" stroke="#111827" stroke-width="1.5" marker-end="url(#filled)"/>
+<line x1="765" y1="540" x2="765" y2="610" stroke="#111827" stroke-width="1.5" marker-end="url(#filled)"/>
+<rect x="330" y="610" width="450" height="8" fill="#111827" stroke="#111827" stroke-width="1.5"/>
+<line x1="555" y1="618" x2="555" y2="676" stroke="#111827" stroke-width="1.5" marker-end="url(#filled)"/>
+<circle cx="555" cy="692" r="12" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+<circle cx="555" cy="692" r="6" fill="#111827" stroke="#111827" stroke-width="1.5"/>
+</svg>
